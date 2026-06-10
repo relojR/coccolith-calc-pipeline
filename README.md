@@ -14,19 +14,6 @@ haptophyte species, based on OrthoFinder output (The orthogroups.tsv file).
 
 The result is a checkpoint table of calcification-candidate OGs that can be used later for validation.
 
-## Current Repository layout
-
-```
-orthogroup-ranking/
-├── README.md
-├── requirements.txt        # pinned dependencies
-├── .gitignore
-├── notebooks/
-│   └── 01_filter_calcification_orthogroups.ipynb   # steps 1–4
-├── data/
-│   └── raw/                # put Orthogroups_diamond.tsv here (git-ignored)
-└── results/                # pipeline outputs land here (git-ignored)
-```
 
 ## Input data
 
@@ -34,10 +21,6 @@ orthogroup-ranking/
 |------|-------|---------------------|
 | `Orthogroups_diamond.tsv` | `data/raw/` | OrthoFinder output: one row per orthogroup, one column per species (cell = protein IDs assigned to that OG for that species, or empty if absent) |
 
-> Record the exact OrthoFinder version and command you ran in this section so the
-> upstream step is reproducible too — e.g. `orthofinder -f proteomes/ -S diamond` with
-> OrthoFinder vX.Y.Z. The raw data is **not** committed (see `.gitignore`); note where the
-> canonical copy lives (shared drive, archive, accession number).
 
 ## Output
 
