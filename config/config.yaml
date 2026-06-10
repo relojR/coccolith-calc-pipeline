@@ -1,0 +1,10 @@
+# Project parameters for the orthogroup filtering pipeline. Use this to configure workflow.
+
+# Which species are calcifying vs. non-calcifying (one row per species).
+species_table: config/species.csv
+
+
+# An OG is kept if it is present in at least this many calcifying species ...
+min_calcifying_species: 4
+# present in at most this fraction of non-calcifying species.
+max_noncalcifying_fraction: 0.10

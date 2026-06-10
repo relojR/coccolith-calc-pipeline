@@ -1,0 +1,29 @@
+# --- Data and outputs (keep the folders, ignore their contents) ---
+# Raw input data is usually large and/or unpublished — don't commit it.
+data/raw/*
+!data/raw/.gitkeep
+
+# Generated outputs are reproducible from the notebook
+results/*
+!results/.gitkeep
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Workflow managers ---
+.snakemake/        
+logs/                  
+work/              
+
+# --- OS / editor cruft ---
+.DS_Store
+*.swp
+.vscode/
+.idea/
